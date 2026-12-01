@@ -1,6 +1,45 @@
 {
     "resourceType": "Patient",
     "id": "822fc181-1aa1-4998-ac1c-578bb3c46bac",
+    "extension": [
+        {
+            "url": "http://hl7.org/fhir/StructureDefinition/patient-nationality",
+            "extension": [
+                {
+                    "url": "code",
+                    "valueCodeableConcept": {
+                        "coding": [
+                            {
+                                "system": "urn:iso:std:iso:3166",
+                                "code": "CO",
+                                "display": "Colombia"
+                            }
+                        ],
+                        "text": "Colombiano"
+                    }
+                },
+                {
+                    "url": "period",
+                    "valuePeriod": {
+                        "start": "2020-10-08"
+                    }
+                }
+            ]
+        },
+        {
+            "url": "http://hl7.org/fhir/StructureDefinition/patient-genderIdentity",
+            "valueCodeableConcept": {
+                "coding": [
+                    {
+                        "system": "http://hl7.org/fhir/gender-identity",
+                        "code": "male",
+                        "display": "Male"
+                    }
+                ],
+                "text": "Masculino"
+            }
+        }
+    ],
     "identifier": [
         {
             "use": "usual",
@@ -43,7 +82,22 @@
             "use": "official",
             "text": "Gabriel Jaime Rodríguez Martínez",
             "family": "Rodríguez Martínez",
-            "given": ["Gabriel", "Jaime"]
+            "_family": {
+                "extension": [
+                    {
+                        "url": "http://hl7.org/fhir/StructureDefinition/humanname-fathers-family",
+                        "valueString": "Rodríguez"
+                    },
+                    {
+                        "url": "http://hl7.org/fhir/StructureDefinition/humanname-fathers-family",
+                        "valueString": "Martínez"
+                    }
+                ]
+            },
+            "given": [
+                "Gabriel",
+                "Jaime"
+            ]
         },
         {
             "use": "usual",
