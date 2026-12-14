@@ -1,0 +1,18 @@
+{
+  "name": "fhir-camp-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Patient con FHIRPath Type Factory y visor HTML",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "crear": "node 01-crear-patient/crear_patient_fhirpath.js",
+    "leer": "node 02-leer-patient/leer_patient_fhirpath.js"
+  },
+  "dependencies": {
+    "fhirpath": "6.0.0",
+    "fhir-kit-client": "2.0.3"
+  },
+  "type": "module"
+}
