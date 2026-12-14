@@ -1,0 +1,12 @@
+{
+  "name": "fhir-camp-python-factory-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motor Type Factory invocado desde Python",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fhirpath": "6.0.0"
+  }
+}
